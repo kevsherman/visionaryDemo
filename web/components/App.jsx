@@ -5,7 +5,7 @@ import {
 } from "@gadgetinc/react-shopify-app-bridge";
 import { NavMenu } from "@shopify/app-bridge-react";
 import { Page, Spinner, Text } from "@shopify/polaris";
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   Outlet,
   Route,
@@ -93,6 +93,7 @@ function EmbeddedApp() {
       <NavMenu>
         <Link to="/" rel="home">Shop Information</Link>
         <Link to="/about">About</Link>
+        <Link to="/test">Test</Link>
       </NavMenu>
     </>
   );

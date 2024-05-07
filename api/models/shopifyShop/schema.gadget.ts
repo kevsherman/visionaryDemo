@@ -6,7 +6,13 @@ import type { GadgetModel } from "gadget-server";
 export const schema: GadgetModel = {
   type: "gadget/model-schema/v1",
   storageKey: "DataModel-Shopify-Shop",
-  fields: {},
+  fields: {
+    credits: {
+      type: "number",
+      default: 20,
+      storageKey: "r5hL94FhSc53",
+    },
+  },
   shopify: {
     fields: [
       "address1",

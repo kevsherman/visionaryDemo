@@ -69,6 +69,11 @@ export const permissions: GadgetPermissions = {
           },
         },
       },
+      actions: {
+        createOneTimePurchase: true,
+        generateAiImage: true,
+        uploadImageToShopify: true,
+      },
     },
     unauthenticated: {
       storageKey: "unauthenticated",

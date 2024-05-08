@@ -22,7 +22,6 @@ import { api } from "../api";
 export default function () {
   const shopify = useAppBridge();
 
-
   const [selectedProductId, setSelectedProductId] = useState('');
   const [showSelectedProduct, setShowSelectedProduct] = useState(false);
   const [selectedImageSource, setSelectedImageSource] = useState('');
@@ -141,7 +140,10 @@ export default function () {
     
   // When image selected for product, set selectedImageSource, and close the modal
   const handleImageClick = useCallback((imageSource) => {
+    console.log("IMAGE SELECTED");
+    
     setSelectedImageSource(imageSource);
+    console.log("ImageSource", imageSource)
     handleProductModalChange();
   }, []);
 
@@ -642,11 +644,10 @@ export default function () {
                       () => handleCreditModalChange()
                     ):(
                       () => generateImage({
+                              imageUrl: selectedImageSource,
                               productId: selectedProductId, 
-                              alphaMatteBuffer: alphaMatteBuffer,
                               prompt: prompt, 
                               adaptor: selectedEngine, 
-                              blend: blend
                             })
                     )}
                   loading={generateImageResult.fetching}

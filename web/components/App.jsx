@@ -93,7 +93,6 @@ function EmbeddedApp() {
       <NavMenu>
         <Link to="/" rel="home">Shop Information</Link>
         <Link to="/about">About</Link>
-        <Link to="/test">Test</Link>
       </NavMenu>
     </>
   );

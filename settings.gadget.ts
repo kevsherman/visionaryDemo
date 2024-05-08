@@ -14,7 +14,7 @@ export const settings: GadgetSettings = {
           "shopifyProductVariant",
         ],
         type: "partner",
-        scopes: ["read_products"],
+        scopes: ["read_products", "write_products"],
       },
     },
   },
